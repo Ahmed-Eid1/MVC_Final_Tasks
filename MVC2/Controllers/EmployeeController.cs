@@ -207,7 +207,7 @@ namespace MVC2.Controllers
         [HttpPost]
         public IActionResult Login(string userName, string password)
         {
-            // Implement your login logic here
+            
             // For example, you can use the UserManager to find the user and check the password
             var user = userManager.FindByNameAsync(userName).Result;
             if (user != null)
