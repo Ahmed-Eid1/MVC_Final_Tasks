@@ -1,0 +1,42 @@
+﻿@using MVC2.Models.ModelVM.EmployeeVM
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model EditEmployeeVM
+@section Scripts
+{
+    <script src="~/lib/jquery-validation/dist/additional-methods.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+}
+@if(ViewBag.ErrorMessage != null)
+{
+    <div class="alert alert-danger" role="alert">
+    @ViewBag.ErrorMessage
+    </div>
+}
+else{
+<form asp-action="SaveEdit" asp-controller="Employee" method="post" enctype="multipart/form-data">
+        <input type="hidden" asp-for="Id" />
+    <div class="mb-3">
+        <label for="exampleInputName" class="form-label">Name</label>
+        <input type="text" asp-for="Name" class="form-control" id="exampleInputName" aria-describedby="emailHelp">
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="exampleInputAge" class="form-label">Age</label>
+        <input type="number" asp-for="Age" class="form-control" id="exampleInputAge">
+        <span asp-validation-for="Age" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="exampleInputImage" class="form-label">Image</label>
+        <input type="file" asp-for="ImagePath" class="form-control" id="exampleInputImage">
+        <span asp-validation-for="ImagePath" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-secondary">Edit</button>
+</form>
+}
+
+ 
