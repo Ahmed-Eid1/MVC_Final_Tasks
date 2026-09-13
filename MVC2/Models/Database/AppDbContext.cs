@@ -12,6 +12,8 @@ namespace MVC2.Models.Database
         {
         }
 
+
+        // this   part is important for Defining and adding Identity to my project 
         override protected void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);

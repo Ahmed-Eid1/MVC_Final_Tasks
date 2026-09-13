@@ -47,6 +47,14 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcR2V0QWxsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[S:/CAREER/ITI/MVC/MVC2/MVC2/Views/Employee/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/CAREER/ITI/MVC/MVC2/MVC2/Views/Employee/RegisterEmployee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcUmVnaXN0ZXJFbXBsb3llZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [S:/CAREER/ITI/MVC/MVC2/MVC2/Views/Employee/selectTheme.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcc2VsZWN0VGhlbWUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
@@ -65,6 +73,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [S:/CAREER/ITI/MVC/MVC2/MVC2/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/CAREER/ITI/MVC/MVC2/MVC2/Views/Shared/_CustomLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9DdXN0b21MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [S:/CAREER/ITI/MVC/MVC2/MVC2/Views/Shared/_ValidationScriptsPartial.cshtml]

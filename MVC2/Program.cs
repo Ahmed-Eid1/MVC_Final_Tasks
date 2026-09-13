@@ -1,5 +1,7 @@
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using MVC2.Models.Database;
+using MVC2.Models.Entities;
 
 namespace MVC2
 {
@@ -8,6 +10,7 @@ namespace MVC2
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+
             var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
             builder.Services.AddDbContext<AppDbContext>(options =>
             {
@@ -15,6 +18,12 @@ namespace MVC2
                 .UseSqlServer(connectionString);
             });
 
+
+            // need it for userManager and signInManager and roleManager and other identity services 
+            builder.Services
+                .AddIdentity<AppUser, IdentityRole<int>>()
+                .AddEntityFrameworkStores<AppDbContext>()
+                .AddDefaultTokenProviders();
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
@@ -36,12 +45,12 @@ namespace MVC2
             }
 
 
-            app.Use(async (context, next) =>
-            {
-                var currentTime = DateTime.Now;
-                context.Response.Headers.Append("X-Current-Time", currentTime.ToString("yyyy-MM-dd HH:mm:ss"));
-                await next.Invoke();
-            });
+            //app.Use(async (context, next) =>
+            //{
+            //    var currentTime = DateTime.Now;
+            //    context.Response.Headers.Append("X-Current-Time", currentTime.ToString("yyyy-MM-dd HH:mm:ss"));
+            //    await next.Invoke();
+            //});
 
             app.UseHttpsRedirection();
             app.UseStaticFiles();
