@@ -1,3 +1,6 @@
+using Microsoft.EntityFrameworkCore;
+using MVC2.Models.Database;
+
 namespace MVC2
 {
     public class Program
@@ -5,11 +8,21 @@ namespace MVC2
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+            var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+            builder.Services.AddDbContext<AppDbContext>(options =>
+            {
+                options
+                .UseSqlServer(connectionString);
+            });
+
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
             builder.Services.AddDistributedMemoryCache();
             builder.Services.AddSession();
+
+            
+                
 
             var app = builder.Build();
             app.UseSession();
@@ -55,15 +68,15 @@ namespace MVC2
             // this middleware is a terminator so when activate it doesn't open the home page
             // cuz finish it's task and short circuit 
 
-            app.Run(async cntxt =>
-            {
-                if (cntxt.Request.Path == "/Edit")
-                {
-                    await cntxt.Response.WriteAsync("Edit Page from Middleware");
-                }
-                else
-                    await cntxt.Response.WriteAsync("Hey Middlewareee");
-            });
+            //app.Run(async cntxt =>
+            //{
+            //    if (cntxt.Request.Path == "/Edit")
+            //    {
+            //        await cntxt.Response.WriteAsync("Edit Page from Middleware");
+            //    }
+            //    else
+            //        await cntxt.Response.WriteAsync("Hey Middlewareee");
+            //});
             #endregion
 
 

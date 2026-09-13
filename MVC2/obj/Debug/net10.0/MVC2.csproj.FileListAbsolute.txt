@@ -7,6 +7,7 @@ S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.csproj.CoreCompileInputs.cach
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.MvcApplicationPartsAssemblyInfo.cache
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.RazorAssemblyInfo.cache
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.RazorAssemblyInfo.cs
+S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.sourcelink.json
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\appsettings.Development.json
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\appsettings.json
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\MVC2.staticwebassets.runtime.json
@@ -24,6 +25,7 @@ S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\System.Web.Helpers.dll
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\System.Web.WebPages.Deployment.dll
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\System.Web.WebPages.Razor.dll
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\System.Web.WebPages.dll
+S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\Microsoft.Build.Framework.dll
 S:\CAREER\ITI\MVC\MVC2\MVC2\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
@@ -160,6 +162,7 @@ S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\scopedcss\bundle\MVC2.styles.css
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\scopedcss\projectbundle\MVC2.bundle.scp.css
+S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\compressed\xsyqbuz1vq-{0}-9v7i7h12e4-9v7i7h12e4.gz
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\compressed\a9b4nqn66f-{0}-61n19gt1b8-61n19gt1b8.gz
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\compressed\lm8h8u5j1i-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\compressed\uhv5uqfkm6-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -228,11 +231,10 @@ S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\staticwebassets.build.json.cache
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\staticwebassets.development.json
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\swae.build.ex.cache
-S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.csproj.Up2Date
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.dll
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\refint\MVC2.dll
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.pdb
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\MVC2.genruntimeconfig.cache
 S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\ref\MVC2.dll
-S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\compressed\xsyqbuz1vq-{0}-9v7i7h12e4-9v7i7h12e4.gz
+S:\CAREER\ITI\MVC\MVC2\MVC2\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

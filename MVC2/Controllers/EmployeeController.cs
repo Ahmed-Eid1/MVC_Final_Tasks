@@ -11,7 +11,14 @@ namespace MVC2.Controllers
     public class EmployeeController : Controller
     {
 
-        AppDbContext db = new AppDbContext();
+        private readonly AppDbContext db;
+        public EmployeeController(AppDbContext db)
+        {
+            this.db = db;
+        }
+
+
+
         public IActionResult GetAll()
         {
             var emps = db.Employees.Select(e => new GetAllEmployeeVM
